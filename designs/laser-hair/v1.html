@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laser Hair Therapy | New York</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+      --color-text-primary: #ffffff;
+      --color-text-secondary: #a1a1aa;
+      --color-background-primary: #050505;
+      --color-background-secondary: #121212;
+      --color-border-tertiary: rgba(255, 255, 255, 0.1);
+      --border-radius-md: 12px;
+      --border-radius-lg: 24px;
+      --color-accent: #EF9F27;
+      --color-accent-hover: #f1b34f;
+      --color-glass: rgba(255, 255, 255, 0.03);
+      --color-glass-border: rgba(255, 255, 255, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--color-background-primary);
+      color: var(--color-text-primary);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    /* Page Tag overlay - absolute positioned for admin preview */
+    .page-tag-container {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      z-index: 100;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .page-tag {
+      display: inline-block;
+      background: rgba(238, 237, 254, 0.9);
+      backdrop-filter: blur(8px);
+      color: #3C3489;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: var(--border-radius-md);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: opacity 0.3s ease;
+    }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.6);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 4px 10px;
+      border-radius: 4px;
+      width: fit-content;
+    }
+
+    /* HERO FULL PAGE */
+    .hero-section {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      padding: 6rem 2rem 2rem;
+      background: radial-gradient(circle at 50% 0%, rgba(239, 159, 39, 0.08) 0%, transparent 50%),
+        linear-gradient(180deg, var(--color-background-primary) 0%, #0a0a0a 100%);
+    }
+
+    .hero-content-wrapper {
+      max-width: 1400px;
+      margin: 0 auto;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+      z-index: 10;
+    }
+
+    .hero-top {
+      text-align: center;
+      max-width: 800px;
+      margin-bottom: 4rem;
+      animation: fadeInDown 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--color-accent);
+      background: rgba(239, 159, 39, 0.05);
+      border: 1px solid rgba(239, 159, 39, 0.2);
+      border-radius: 40px;
+      padding: 6px 18px;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 0 20px rgba(239, 159, 39, 0.1);
+      transition: all 0.3s ease;
+    }
+
+    .hero-eyebrow:hover {
+      background: rgba(239, 159, 39, 0.1);
+      transform: translateY(-2px);
+      box-shadow: 0 0 30px rgba(239, 159, 39, 0.2);
+    }
+
+    .hero-h1 {
+      font-size: clamp(3rem, 5vw, 4.5rem);
+      font-weight: 700;
+      line-height: 1.1;
+      color: #ffffff;
+      margin-bottom: 1.5rem;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-h1 span {
+      color: transparent;
+      background: linear-gradient(135deg, #EF9F27 0%, #F5C67C 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1rem, 1.2vw, 1.125rem);
+      color: var(--color-text-secondary);
+      line-height: 1.7;
+      max-width: 640px;
+      margin: 0 auto 2.5rem;
+      font-weight: 400;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-bottom: 3rem;
+    }
+
+    .hero-badge {
+      font-size: 13px;
+      color: #e4e4e7;
+      background: var(--color-glass);
+      border: 1px solid var(--color-glass-border);
+      backdrop-filter: blur(10px);
+      border-radius: 40px;
+      padding: 8px 18px;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      cursor: default;
+    }
+
+    .hero-badge:hover {
+      background: rgba(255, 255, 255, 0.08);
+      transform: translateY(-2px);
+    }
+
+    .hero-badge-gold {
+      font-size: 13px;
+      color: #633806;
+      background: linear-gradient(135deg, #FAEEDA 0%, #F1D4A6 100%);
+      border: 1px solid rgba(250, 238, 218, 0.5);
+      border-radius: 40px;
+      padding: 8px 18px;
+      font-weight: 600;
+      box-shadow: 0 4px 15px rgba(239, 159, 39, 0.15);
+      transition: all 0.3s ease;
+      cursor: default;
+    }
+
+    .hero-badge-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(239, 159, 39, 0.25);
+    }
+
+    .hero-cta-row {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--color-accent) 0%, #F5C67C 100%);
+      color: #1a0e00;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 14px 32px;
+      border-radius: 40px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 4px 15px rgba(239, 159, 39, 0.2);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(239, 159, 39, 0.4);
+    }
+
+    .btn-outline {
+      background: var(--color-glass);
+      backdrop-filter: blur(10px);
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 500;
+      padding: 14px 32px;
+      border-radius: 40px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.3);
+      transform: translateY(-3px);
+    }
+
+    /* IMAGE GRID - Premium Layout */
+    .hero-grid-container {
+      width: 100%;
+      margin-top: 2rem;
+      animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards;
+      opacity: 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 2fr 1fr;
+      grid-template-rows: minmax(280px, auto) minmax(280px, auto);
+      gap: 16px;
+      width: 100%;
+    }
+
+    .grid-cell {
+      background: var(--color-glass);
+      border: 1px solid var(--color-glass-border);
+      border-radius: var(--border-radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.5s ease;
+      backdrop-filter: blur(20px);
+    }
+
+    .grid-cell:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+      border-color: rgba(255, 255, 255, 0.15);
+    }
+
+    .grid-cell.tall {
+      grid-row: span 2;
+    }
+
+    .grid-text-card {
+      padding: 2.5rem 2rem;
+      justify-content: flex-end;
+      background: linear-gradient(180deg, rgba(25, 25, 25, 0) 0%, rgba(15, 15, 15, 0.8) 100%);
+    }
+
+    .grid-text-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, transparent 100%);
+      pointer-events: none;
+    }
+
+    .grid-text-card .label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--color-accent);
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+
+    .grid-text-card .value {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #ffffff;
+      line-height: 1.3;
+      margin-bottom: 8px;
+    }
+
+    .grid-text-card .sub {
+      font-size: 14px;
+      color: var(--color-text-secondary);
+      line-height: 1.6;
+    }
+
+    .img-placeholder {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(45deg, #111, #1a1a1a);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .img-placeholder::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.03), transparent);
+      animation: shimmer 8s infinite;
+    }
+
+    .img-label {
+      font-size: 12px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.3);
+      padding: 8px 16px;
+      background: rgba(0, 0, 0, 0.4);
+      border-radius: 20px;
+      backdrop-filter: blur(4px);
+    }
+
+    /* Image Overlays for realistic feel */
+    .img-placeholder.tall {
+      background: url('https://hairregrowsolutions.com/wp-content/uploads/2026/05/lllt.png') center/cover no-repeat;
+    }
+
+    .img-placeholder.tall::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, transparent 50%);
+    }
+
+    .img-placeholder-2 {
+      background: url('https://hairregrowsolutions.com/wp-content/uploads/2026/03/woman-receiving-lllt-red-light-therapy-scalp-Hair-ReGrow-Solutions.webp') center/cover no-repeat;
+    }
+
+    .img-placeholder-3 {
+      background: url('https://hairregrowsolutions.com/wp-content/uploads/2026/01/Professional-LLLT-Device-Hair-loss-Restoration-Hair-ReGrow-Solutions-e1777887184850.png') center/cover no-repeat;
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes shimmer {
+      100% {
+        left: 200%;
+      }
+    }
+
+    @media (max-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .grid-cell.tall {
+        grid-row: auto;
+      }
+
+      .hero-grid .tall {
+        grid-column: 1 / -1;
+        min-height: 400px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero-section {
+        padding: 5rem 1.5rem 2rem;
+      }
+
+      .hero-h1 {
+        font-size: 2.5rem;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: minmax(240px, auto);
+      }
+
+      .hero-cta-row {
+        flex-direction: column;
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+      }
+
+      .btn-gold,
+      .btn-outline {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .page-tag-container {
+        position: relative;
+        top: 0;
+        left: 0;
+        margin-bottom: 2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="page-tag-container">
+    <div class="page-tag">LaserHair 160™ - Hero Section Redesign for SEO</div>
+    <div class="section-label">Hero Preview - Full Page Design</div>
+  </div>
+
+  <section class="hero-section">
+    <div class="hero-content-wrapper">
+      <div class="hero-top">
+        <div class="hero-eyebrow">Non-Surgical · New York · Manhattan &amp; Westchester</div>
+        <h1 class="hero-h1">
+          <span>Laser Hair Therapy</span><br>in New York
+        </h1>
+        <p class="hero-subtitle">
+          The LaserHair 160™ a precision low level red light therapy experience designed to strengthen follicles,
+          support scalp vitality, and restore the appearance of fuller hair. No surgery. No downtime.
+        </p>
+        <div class="hero-badges">
+          <span class="hero-badge">160 Red Light Diodes · 650nm</span>
+          <span class="hero-badge">Non-Invasive &amp; Painless</span>
+          <span class="hero-badge">Men &amp; Women</span>
+          <span class="hero-badge-gold">Available in Manhattan &amp; White Plains</span>
+        </div>
+        <div class="hero-cta-row">
+          <button class="btn-gold">
+            Book a Consultation
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </button>
+          <button class="btn-outline">Learn How It Works</button>
+        </div>
+      </div>
+
+      <div class="hero-grid-container">
+        <div class="hero-grid">
+          <div class="grid-cell grid-text-card">
+            <span class="label">The Technology</span>
+            <h3 class="value">160 Low-Level Red-Light Diodes</h3>
+            <p class="sub">650nm wavelength · uniform scalp coverage · digitally timed sessions for maximum efficacy.
+            </p>
+          </div>
+
+          <div class="grid-cell tall">
+            <div class="img-placeholder tall">
+              <!-- <span class="img-label">Hero Image (Woman with flowing hair)</span> -->
+            </div>
+          </div>
+
+          <div class="grid-cell">
+            <div class="img-placeholder img-placeholder-2">
+              <!-- <span class="img-label">Device Detail Image</span> -->
+            </div>
+          </div>
+
+          <div class="grid-cell">
+            <div class="img-placeholder img-placeholder-3">
+              <!-- <span class="img-label">Scalp Application Image</span> -->
+            </div>
+          </div>
+
+          <div class="grid-cell grid-text-card">
+            <span class="label">Why It Works</span>
+            <h3 class="value">Improve Nutrient Balance for Growth</h3>
+            <p class="sub">Supports follicle vitality · scalp circulation · complements all personalized hair
+              restoration plans.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+
+</html>
