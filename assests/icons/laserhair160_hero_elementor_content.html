@@ -1,0 +1,175 @@
+
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  .wrap { padding: 1.5rem 0; max-width: 900px; font-family: var(--font-sans); }
+  .page-tag { display: inline-block; background: #EEEDFE; color: #3C3489; font-size: 12px; font-weight: 500; padding: 4px 12px; border-radius: var(--border-radius-md); margin-bottom: 1.25rem; }
+  .section-label { font-size: 11px; font-weight: 500; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px; }
+  .divider { border: none; border-top: 0.5px solid var(--color-border-tertiary); margin: 1.5rem 0; }
+
+  /* HERO PREVIEW */
+  .hero-preview { background: #0a0a0a; border-radius: var(--border-radius-lg); padding: 0; overflow: hidden; margin-bottom: 12px; }
+  .hero-top { padding: 3rem 2.5rem 2rem; text-align: center; border-bottom: 0.5px solid #222; }
+  .hero-eyebrow { display: inline-block; font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: #EF9F27; border: 0.5px solid #EF9F27; border-radius: 40px; padding: 4px 14px; margin-bottom: 1.25rem; }
+  .hero-h1 { font-size: 42px; font-weight: 700; line-height: 1.15; color: #ffffff; margin-bottom: 0.5rem; }
+  .hero-h1 span { color: #EF9F27; }
+  .hero-subtitle { font-size: 15px; color: #aaaaaa; line-height: 1.6; max-width: 560px; margin: 0 auto 1.75rem; }
+  .hero-badges { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 1.75rem; }
+  .hero-badge { font-size: 12px; color: #cccccc; background: #1a1a1a; border: 0.5px solid #333; border-radius: 40px; padding: 5px 14px; }
+  .hero-badge-gold { font-size: 12px; color: #633806; background: #FAEEDA; border-radius: 40px; padding: 5px 14px; font-weight: 500; }
+  .hero-cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .btn-gold { background: #EF9F27; color: #1a0e00; font-size: 14px; font-weight: 500; padding: 10px 24px; border-radius: 40px; border: none; cursor: pointer; }
+  .btn-outline { background: transparent; color: #ffffff; font-size: 14px; font-weight: 500; padding: 10px 24px; border-radius: 40px; border: 0.5px solid #555; cursor: pointer; }
+
+  /* IMAGE GRID */
+  .hero-grid { display: grid; grid-template-columns: 1fr 1.8fr 1fr; grid-template-rows: auto auto; gap: 3px; background: #000; }
+  .grid-cell { background: #1a1a1a; overflow: hidden; display: flex; align-items: flex-end; }
+  .grid-cell.tall { grid-row: span 2; }
+  .grid-text-card { background: #111; padding: 1.5rem; display: flex; flex-direction: column; justify-content: flex-end; }
+  .grid-text-card .label { font-size: 11px; color: #EF9F27; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 6px; }
+  .grid-text-card .value { font-size: 16px; font-weight: 500; color: #ffffff; line-height: 1.4; }
+  .grid-text-card .sub { font-size: 12px; color: #888; margin-top: 4px; line-height: 1.5; }
+  .img-placeholder { width: 100%; height: 100%; min-height: 180px; background: #1e1e1e; display: flex; align-items: center; justify-content: center; }
+  .img-placeholder.tall { min-height: 380px; }
+  .img-label { font-size: 11px; color: #555; }
+
+  /* ELEMENTOR COPY PANEL */
+  .copy-panel { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 1.25rem; margin-bottom: 10px; }
+  .copy-row { margin-bottom: 14px; }
+  .copy-row:last-child { margin-bottom: 0; }
+  .copy-field { font-size: 11px; font-weight: 500; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 5px; }
+  .copy-value { font-size: 14px; color: var(--color-text-primary); line-height: 1.6; background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 10px 12px; }
+  .copy-value.headline { font-size: 16px; font-weight: 500; }
+  .kw { background: #FAEEDA; color: #633806; border-radius: 3px; padding: 0 3px; font-weight: 500; }
+  .elementor-tag { display: inline-block; font-size: 10px; background: #E6F1FB; color: #0C447C; padding: 2px 8px; border-radius: var(--border-radius-md); margin-left: 8px; vertical-align: middle; font-weight: 500; }
+  .tip { font-size: 12px; color: var(--color-text-secondary); border-left: 2px solid #B5D4F4; padding-left: 10px; margin-top: 6px; line-height: 1.6; }
+
+  @media (max-width: 600px) {
+    .hero-h1 { font-size: 28px; }
+    .hero-grid { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+
+<div class="wrap">
+  <div class="page-tag">LaserHair 160™ — Hero Section Redesign for SEO</div>
+
+  <div class="section-label">Hero Preview — How it should look in Elementor</div>
+  <div class="hero-preview">
+    <div class="hero-top">
+      <div class="hero-eyebrow">Non-Surgical · New York · Manhattan &amp; Westchester</div>
+      <div class="hero-h1">
+        <span>Laser Hair Therapy</span><br>in New York
+      </div>
+      <div class="hero-subtitle">
+        The LaserHair 160™ — a precision low-level red light therapy experience designed to strengthen follicles, support scalp vitality, and restore the appearance of fuller hair. No surgery. No downtime.
+      </div>
+      <div class="hero-badges">
+        <span class="hero-badge">160 Red-Light Diodes · 650nm</span>
+        <span class="hero-badge">Non-Invasive &amp; Painless</span>
+        <span class="hero-badge">Men &amp; Women</span>
+        <span class="hero-badge-gold">Available in Manhattan &amp; White Plains</span>
+      </div>
+      <div class="hero-cta-row">
+        <button class="btn-gold">Book a Consultation</button>
+        <button class="btn-outline">Learn How It Works</button>
+      </div>
+    </div>
+    <div class="hero-grid">
+      <div class="grid-cell grid-text-card">
+        <div class="label">The Technology</div>
+        <div class="value">160 Low-Level Red-Light Diodes</div>
+        <div class="sub">650nm wavelength · uniform scalp coverage · digitally timed sessions</div>
+      </div>
+      <div class="grid-cell tall">
+        <div class="img-placeholder tall"><span class="img-label">Keep existing hero image (woman, flowing hair)</span></div>
+      </div>
+      <div class="grid-cell">
+        <div class="img-placeholder"><span class="img-label">Keep existing image</span></div>
+      </div>
+      <div class="grid-cell">
+        <div class="img-placeholder"><span class="img-label">Keep existing image</span></div>
+      </div>
+      <div class="grid-cell grid-text-card">
+        <div class="label">Why It Works</div>
+        <div class="value">Improve Nutrient Balance for Optimal Hair Growth</div>
+        <div class="sub">Supports follicle vitality · scalp circulation · complements all hair plans</div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section-label">Elementor Copy — Field by Field</div>
+
+  <div class="copy-panel">
+    <div class="copy-row">
+      <div class="copy-field">Eyebrow / Label text <span class="elementor-tag">Text Widget · Small</span></div>
+      <div class="copy-value">Non-Surgical Laser Hair Therapy · New York · Manhattan &amp; Westchester</div>
+      <div class="tip">This line alone puts the primary keyword above the H1 — Google reads it as page context. Style it small, gold/amber colored, all-caps in Elementor.</div>
+    </div>
+    <div class="copy-row">
+      <div class="copy-field">H1 — Main Heading <span class="elementor-tag">Heading Widget · H1</span></div>
+      <div class="copy-value headline"><span class="kw">Laser Hair Therapy in New York</span> — Strengthen Hair from Within and Support Follicle Health</div>
+      <div class="tip">Replace current H1 "LaserHair 160™" — the branded name alone is not searchable. Primary keyword must lead the H1. Keep "LaserHair 160™" as the H2 or subheading below.</div>
+    </div>
+    <div class="copy-row">
+      <div class="copy-field">H2 — Branded Subheading <span class="elementor-tag">Heading Widget · H2</span></div>
+      <div class="copy-value">Introducing the LaserHair 160™ — A Premium <span class="kw">Low-Level Light Therapy (LLLT)</span> Experience for Scalp Renewal &amp; Hair Vitality</div>
+    </div>
+    <div class="copy-row">
+      <div class="copy-field">Hero Description / Paragraph <span class="elementor-tag">Text Editor Widget</span></div>
+      <div class="copy-value">The LaserHair 160™ is a sophisticated, <span class="kw">non-invasive laser hair therapy</span> experience designed to support the appearance of fuller, healthier-looking hair while promoting overall scalp vitality. Crafted for those who value both science and serenity, this ritual blends advanced <span class="kw">red light therapy for hair growth</span> with a spa-inspired environment — available at our <span class="kw">New York hair restoration clinics</span> in Midtown Manhattan and White Plains, Westchester.</div>
+    </div>
+    <div class="copy-row">
+      <div class="copy-field">Trust Badges / Icon List <span class="elementor-tag">Icon List Widget</span></div>
+      <div class="copy-value">
+        160 Red-Light Diodes at 650nm Wavelength<br>
+        Non-Invasive, Needle-Free &amp; Downtime-Free<br>
+        Safe for All Hair Types — Men &amp; Women<br>
+        Available in Midtown Manhattan &amp; White Plains, NY
+      </div>
+      <div class="tip">Use Elementor Icon List widget with amber/gold checkmark icons. These 4 points reinforce keywords and location without disrupting the hero visually.</div>
+    </div>
+    <div class="copy-row">
+      <div class="copy-field">CTA Button 1 (Primary) <span class="elementor-tag">Button Widget</span></div>
+      <div class="copy-value">Book a Free Consultation</div>
+    </div>
+    <div class="copy-row">
+      <div class="copy-field">CTA Button 2 (Secondary) <span class="elementor-tag">Button Widget · Outline Style</span></div>
+      <div class="copy-value">See How LaserHair 160™ Works</div>
+    </div>
+  </div>
+
+  <div class="copy-panel">
+    <div class="copy-row">
+      <div class="copy-field">Image Grid — Text Card 1 (bottom-left dark card)</div>
+      <div class="copy-value">
+        <strong>Label (small gold text):</strong> The Technology<br>
+        <strong>Heading:</strong> 160 Low-Level Red-Light Diodes<br>
+        <strong>Body:</strong> 650nm wavelength · uniform scalp coverage · digitally timed sessions for consistent results
+      </div>
+      <div class="tip">This replaces "Strengthen Hair from Within and Support Follicle Health" — adds the tech spec (650nm / LLLT) which is a real search term.</div>
+    </div>
+    <div class="copy-row">
+      <div class="copy-field">Image Grid — Text Card 2 (bottom-right dark card)</div>
+      <div class="copy-value">
+        <strong>Label (small gold text):</strong> Why It Works<br>
+        <strong>Heading:</strong> Improve Nutrient Balance for Optimal Hair Growth<br>
+        <strong>Body:</strong> Supports follicle vitality · scalp circulation · designed to complement your personalized hair plan
+      </div>
+      <div class="tip">Keep original heading but add the label + body text. Currently this card has a heading with no context — adding the label and supporting copy makes it scannable and SEO-readable.</div>
+    </div>
+  </div>
+
+  <div class="copy-panel">
+    <div class="copy-row">
+      <div class="copy-field">Alt Text for All Hero Images <span class="elementor-tag">Image Widget · Alt Text field</span></div>
+      <div class="copy-value">
+        Image 1 (woman): Woman with healthy, full hair after laser hair therapy in New York<br>
+        Image 2 (man): Man experiencing non-surgical laser hair treatment at Hair Regrow Solutions NYC<br>
+        Image 3 (woman, flowing): Results of low-level light therapy LLLT for hair growth in Manhattan<br>
+        Image 4 (man seated): Male hair loss treatment with LaserHair 160 at Hair Regrow Solutions New York
+      </div>
+      <div class="tip">Alt text is a major missed SEO opportunity on image-heavy hero sections. These are keyword-rich but natural — paste them directly into the Elementor Image widget's Alt Text field.</div>
+    </div>
+  </div>
+</div>
