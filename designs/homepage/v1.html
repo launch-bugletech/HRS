@@ -7269,7 +7269,9 @@
 											data-widget_type="shortcode.default">
 											<div class="elementor-shortcode">
 
-												<link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+												<link
+													href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@300;400;500;600;700&display=swap"
+													rel="stylesheet">
 
 												<style>
 													.bento-section {
@@ -7279,26 +7281,33 @@
 														position: relative;
 														overflow: hidden;
 													}
+
 													.bento-bg-glow-1 {
 														position: absolute;
-														top: 10%; left: -10%;
-														width: 50vw; height: 50vw;
-														background: radial-gradient(circle, rgba(217,165,32,0.08) 0%, rgba(0,0,0,0) 60%);
+														top: 10%;
+														left: -10%;
+														width: 50vw;
+														height: 50vw;
+														background: radial-gradient(circle, rgba(217, 165, 32, 0.08) 0%, rgba(0, 0, 0, 0) 60%);
 														border-radius: 50%;
 														filter: blur(80px);
 														z-index: 0;
 														pointer-events: none;
 													}
+
 													.bento-bg-glow-2 {
 														position: absolute;
-														bottom: -10%; right: -5%;
-														width: 40vw; height: 40vw;
-														background: radial-gradient(circle, rgba(217,165,32,0.06) 0%, rgba(0,0,0,0) 60%);
+														bottom: -10%;
+														right: -5%;
+														width: 40vw;
+														height: 40vw;
+														background: radial-gradient(circle, rgba(217, 165, 32, 0.06) 0%, rgba(0, 0, 0, 0) 60%);
 														border-radius: 50%;
 														filter: blur(80px);
 														z-index: 0;
 														pointer-events: none;
 													}
+
 													.bento-container {
 														max-width: 1280px;
 														margin: 0 auto;
@@ -7308,6 +7317,7 @@
 														grid-template-columns: repeat(12, 1fr);
 														gap: 20px;
 													}
+
 													.bento-card {
 														background: rgba(255, 255, 255, 0.03);
 														border: 1px solid rgba(255, 255, 255, 0.06);
@@ -7321,86 +7331,314 @@
 														position: relative;
 														overflow: hidden;
 													}
+
 													.bento-card::before {
 														content: '';
 														position: absolute;
-														top: 0; left: 0; right: 0; bottom: 0;
-														background: linear-gradient(135deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 100%);
+														top: 0;
+														left: 0;
+														right: 0;
+														bottom: 0;
+														background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0) 100%);
 														opacity: 0;
 														transition: opacity 0.4s ease;
 														z-index: 0;
 													}
+
 													.bento-card:hover {
 														transform: translateY(-6px);
 														border-color: rgba(217, 165, 32, 0.3);
-														box-shadow: 0 12px 40px rgba(0,0,0,0.4), 0 0 20px rgba(217, 165, 32, 0.1);
+														box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(217, 165, 32, 0.1);
 													}
-													.bento-card:hover::before { opacity: 1; }
-													.bento-card > * { position: relative; z-index: 1; }
 
-													.bento-header { grid-column: span 12; text-align: center; padding: 20px 0 40px; }
+													.bento-card:hover::before {
+														opacity: 1;
+													}
+
+													.bento-card>* {
+														position: relative;
+														z-index: 1;
+													}
+
+													.bento-header {
+														grid-column: span 12;
+														text-align: center;
+														padding: 20px 0 40px;
+													}
+
 													.bento-eyebrow {
-														display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase;
-														color: #D9A520; background: rgba(217,165,32,0.1); border: 1px solid rgba(217,165,32,0.2);
-														border-radius: 30px; padding: 8px 20px; margin-bottom: 24px;
+														display: inline-block;
+														font-size: 13px;
+														font-weight: 600;
+														letter-spacing: 0.2em;
+														text-transform: uppercase;
+														color: #D9A520;
+														background: rgba(217, 165, 32, 0.1);
+														border: 1px solid rgba(217, 165, 32, 0.2);
+														border-radius: 30px;
+														padding: 8px 20px;
+														margin-bottom: 24px;
 													}
-													.bento-title { font-size: clamp(32px, 4vw, 56px); font-weight: 700; color: #fff; margin: 0 0 20px; line-height: 1.15; letter-spacing: -0.02em; }
-													.bento-sub { font-size: 18px; color: rgba(255,255,255,0.6); max-width: 600px; margin: 0 auto; line-height: 1.6; }
 
-													.b-span-4 { grid-column: span 4; }
-													.b-span-8 { grid-column: span 8; }
+													.bento-title {
+														font-size: clamp(32px, 4vw, 56px);
+														font-weight: 700;
+														color: #fff;
+														margin: 0 0 20px;
+														line-height: 1.15;
+														letter-spacing: -0.02em;
+													}
+
+													.bento-sub {
+														font-size: 18px;
+														color: rgba(255, 255, 255, 0.6);
+														max-width: 600px;
+														margin: 0 auto;
+														line-height: 1.6;
+													}
+
+													.b-span-4 {
+														grid-column: span 4;
+													}
+
+													.b-span-8 {
+														grid-column: span 8;
+													}
 
 													.bento-icon-box {
-														width: 64px; height: 64px; border-radius: 16px; background: rgba(217,165,32,0.08); border: 1px solid rgba(217,165,32,0.15);
-														display: flex; align-items: center; justify-content: center; margin: 0 auto 24px auto; transition: all 0.4s ease;
+														width: 64px;
+														height: 64px;
+														border-radius: 16px;
+														background: rgba(217, 165, 32, 0.08);
+														border: 1px solid rgba(217, 165, 32, 0.15);
+														display: flex;
+														align-items: center;
+														justify-content: center;
+														margin: 0 auto 24px auto;
+														transition: all 0.4s ease;
 													}
-													.bento-card:hover .bento-icon-box { background: rgba(217,165,32,0.15); border-color: rgba(217,165,32,0.4); transform: scale(1.08) rotate(-5deg); }
-													.bento-icon-box svg { width: 32px; height: 32px; stroke: #D9A520; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-													.bento-feat-title { font-size: 24px; font-weight: 700; color: #fff; margin-bottom: 14px; line-height: 1.3; text-align: center; }
-													.bento-feat-desc { font-size: 16px; color: rgba(255,255,255,0.6); line-height: 1.6; text-align: center; }
 
-													.bento-stat-wrapper { grid-column: span 4; display: grid; grid-template-rows: 1fr 1fr; gap: 20px; }
+													.bento-card:hover .bento-icon-box {
+														background: rgba(217, 165, 32, 0.15);
+														border-color: rgba(217, 165, 32, 0.4);
+														transform: scale(1.08) rotate(-5deg);
+													}
+
+													.bento-icon-box svg {
+														width: 32px;
+														height: 32px;
+														stroke: #D9A520;
+														fill: none;
+														stroke-width: 1.8;
+														stroke-linecap: round;
+														stroke-linejoin: round;
+													}
+
+													.bento-feat-title {
+														font-size: 24px;
+														font-weight: 700;
+														color: #fff;
+														margin-bottom: 14px;
+														line-height: 1.3;
+														text-align: center;
+													}
+
+													.bento-feat-desc {
+														font-size: 16px;
+														color: rgba(255, 255, 255, 0.6);
+														line-height: 1.6;
+														text-align: center;
+													}
+
+													.bento-stat-wrapper {
+														grid-column: span 4;
+														display: grid;
+														grid-template-rows: 1fr 1fr;
+														gap: 20px;
+													}
+
 													.bento-stat {
-														background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 24px; padding: 24px;
-														display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; transition: all 0.4s ease;
+														background: rgba(255, 255, 255, 0.02);
+														border: 1px solid rgba(255, 255, 255, 0.06);
+														border-radius: 24px;
+														padding: 24px;
+														display: flex;
+														flex-direction: column;
+														justify-content: center;
+														align-items: center;
+														text-align: center;
+														transition: all 0.4s ease;
 													}
-													.bento-stat:hover { transform: translateY(-4px); border-color: rgba(217,165,32,0.3); background: rgba(217,165,32,0.03); }
-													.bento-stat-num { font-size: 44px; font-weight: 700; color: #fff; line-height: 1; margin-bottom: 8px; }
-													.bento-stat-num span { color: #D9A520; }
-													.bento-stat-label { font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.4; }
 
-													.bento-testim { background: linear-gradient(145deg, rgba(217,165,32,0.08) 0%, rgba(255,255,255,0.02) 100%); border: 1px solid rgba(217,165,32,0.15); justify-content: center; }
-													.bento-testim-quote { font-size: 24px; line-height: 1.5; color: #fff; font-style: italic; margin-bottom: 32px; font-weight: 300; }
-													.bento-author { display: flex; align-items: center; gap: 16px; }
+													.bento-stat:hover {
+														transform: translateY(-4px);
+														border-color: rgba(217, 165, 32, 0.3);
+														background: rgba(217, 165, 32, 0.03);
+													}
+
+													.bento-stat-num {
+														font-size: 44px;
+														font-weight: 700;
+														color: #fff;
+														line-height: 1;
+														margin-bottom: 8px;
+													}
+
+													.bento-stat-num span {
+														color: #D9A520;
+													}
+
+													.bento-stat-label {
+														font-size: 14px;
+														color: rgba(255, 255, 255, 0.5);
+														line-height: 1.4;
+													}
+
+													.bento-testim {
+														background: linear-gradient(145deg, rgba(217, 165, 32, 0.08) 0%, rgba(255, 255, 255, 0.02) 100%);
+														border: 1px solid rgba(217, 165, 32, 0.15);
+														justify-content: center;
+													}
+
+													.bento-testim-quote {
+														font-size: 24px;
+														line-height: 1.5;
+														color: #fff;
+														font-style: italic;
+														margin-bottom: 32px;
+														font-weight: 300;
+													}
+
+													.bento-author {
+														display: flex;
+														align-items: center;
+														gap: 16px;
+													}
+
 													.bento-author-av {
-														width: 48px; height: 48px; border-radius: 50%; background: rgba(217,165,32,0.2); color: #D9A520;
-														font-weight: 600; font-size: 18px; display: flex; align-items: center; justify-content: center;
+														width: 48px;
+														height: 48px;
+														border-radius: 50%;
+														background: rgba(217, 165, 32, 0.2);
+														color: #D9A520;
+														font-weight: 600;
+														font-size: 18px;
+														display: flex;
+														align-items: center;
+														justify-content: center;
 													}
-													.bento-author-name { font-size: 16px; color: #fff; font-weight: 600; margin-bottom: 4px; }
-													.bento-author-role { font-size: 13px; color: rgba(255,255,255,0.5); }
-													.bento-quote-mark { position: absolute; right: 40px; bottom: 40px; font-size: 120px; font-family: Georgia, serif; line-height: 0; color: rgba(217,165,32,0.1); pointer-events: none; }
 
-													.bento-cta { background: #D9A520; border: none; text-align: center; justify-content: center; align-items: center; text-decoration: none; color: #000; }
-													.bento-cta:hover { background: #e8b82a; transform: translateY(-6px) scale(1.02); box-shadow: 0 16px 40px rgba(217,165,32,0.3); }
-													.bento-cta-title { font-size: 32px; font-weight: 700; color: #000; margin-bottom: 16px; line-height: 1.2; }
-													.bento-cta-btn {
-														display: inline-flex; align-items: center; gap: 8px; background: #000; color: #D9A520;
-														padding: 16px 32px; border-radius: 40px; font-weight: 600; font-size: 15px; transition: all 0.3s ease;
+													.bento-author-name {
+														font-size: 16px;
+														color: #fff;
+														font-weight: 600;
+														margin-bottom: 4px;
 													}
-													.bento-cta:hover .bento-cta-btn { gap: 12px; background: #111; }
-													.bento-cta-btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; }
+
+													.bento-author-role {
+														font-size: 13px;
+														color: rgba(255, 255, 255, 0.5);
+													}
+
+													.bento-quote-mark {
+														position: absolute;
+														right: 40px;
+														bottom: 40px;
+														font-size: 120px;
+														font-family: Georgia, serif;
+														line-height: 0;
+														color: rgba(217, 165, 32, 0.1);
+														pointer-events: none;
+													}
+
+													.bento-cta {
+														background: #D9A520;
+														border: none;
+														text-align: center;
+														justify-content: center;
+														align-items: center;
+														text-decoration: none;
+														color: #000;
+													}
+
+													.bento-cta:hover {
+														background: #e8b82a;
+														transform: translateY(-6px) scale(1.02);
+														box-shadow: 0 16px 40px rgba(217, 165, 32, 0.3);
+													}
+
+													.bento-cta-title {
+														font-size: 32px;
+														font-weight: 700;
+														color: #000;
+														margin-bottom: 16px;
+														line-height: 1.2;
+													}
+
+													.bento-cta-btn {
+														display: inline-flex;
+														align-items: center;
+														gap: 8px;
+														background: #000;
+														color: #D9A520;
+														padding: 16px 32px;
+														border-radius: 40px;
+														font-weight: 600;
+														font-size: 15px;
+														transition: all 0.3s ease;
+													}
+
+													.bento-cta:hover .bento-cta-btn {
+														gap: 12px;
+														background: #111;
+													}
+
+													.bento-cta-btn svg {
+														width: 18px;
+														height: 18px;
+														fill: none;
+														stroke: currentColor;
+														stroke-width: 2;
+													}
 
 													@media(max-width: 1024px) {
-														.b-span-4 { grid-column: span 6; }
-														.b-span-8 { grid-column: span 12; }
-														.bento-stat-wrapper { grid-column: span 12; grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
+														.b-span-4 {
+															grid-column: span 6;
+														}
+
+														.b-span-8 {
+															grid-column: span 12;
+														}
+
+														.bento-stat-wrapper {
+															grid-column: span 12;
+															grid-template-columns: 1fr 1fr;
+															grid-template-rows: auto;
+														}
 													}
+
 													@media(max-width: 768px) {
-														.b-span-4, .b-span-8 { grid-column: span 12; }
-														.bento-stat-wrapper { grid-template-columns: 1fr; }
-														.bento-section { padding: 60px 20px; }
-														.bento-card { padding: 28px; }
-														.bento-testim-quote { font-size: 20px; }
+
+														.b-span-4,
+														.b-span-8 {
+															grid-column: span 12;
+														}
+
+														.bento-stat-wrapper {
+															grid-template-columns: 1fr;
+														}
+
+														.bento-section {
+															padding: 60px 20px;
+														}
+
+														.bento-card {
+															padding: 28px;
+														}
+
+														.bento-testim-quote {
+															font-size: 20px;
+														}
 													}
 												</style>
 
@@ -7409,72 +7647,113 @@
 													<div class="bento-bg-glow-2"></div>
 
 													<div class="bento-container">
-														
+
 														<div class="bento-header">
 															<div class="bento-eyebrow">Our clinic</div>
 															<h2 class="bento-title">Why clients choose our services</h2>
-															<p class="bento-sub">Science backed, non surgical solutions built around your scalp not a generic protocol.</p>
+															<p class="bento-sub">Science backed, non surgical solutions
+																built around your scalp not a generic protocol.</p>
 														</div>
 
 														<div class="bento-card b-span-4">
-															<div class="bento-icon-box"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M21 21l-3.5-3.5"/><circle cx="11" cy="11" r="2.5"/></svg></div>
+															<div class="bento-icon-box"><svg viewBox="0 0 24 24">
+																	<circle cx="11" cy="11" r="6" />
+																	<path d="M21 21l-3.5-3.5" />
+																	<circle cx="11" cy="11" r="2.5" />
+																</svg></div>
 															<div class="bento-feat-title">Root cause analysis</div>
-															<div class="bento-feat-desc">Dermoscopy and trichology imaging to identify what is actually driving hair loss not surface level guesswork.</div>
+															<div class="bento-feat-desc">Dermoscopy and trichology
+																imaging to identify what is actually driving hair loss
+																not surface level guesswork.</div>
 														</div>
 
 														<div class="bento-card b-span-4">
-															<div class="bento-icon-box"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+															<div class="bento-icon-box"><svg viewBox="0 0 24 24">
+																	<path
+																		d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+																</svg></div>
 															<div class="bento-feat-title">Non surgical solutions</div>
-															<div class="bento-feat-desc">Every service is non invasive, downtime free, and scientifically guided no needles, no surgery, no recovery time.</div>
+															<div class="bento-feat-desc">Every service is non invasive,
+																downtime free, and scientifically guided no needles, no
+																surgery, no recovery time.</div>
 														</div>
 
 														<div class="bento-card b-span-4">
-															<div class="bento-icon-box"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+															<div class="bento-icon-box"><svg viewBox="0 0 24 24">
+																	<path
+																		d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+																	<circle cx="9" cy="7" r="4" />
+																	<path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+																	<path d="M16 3.13a4 4 0 0 1 0 7.75" />
+																</svg></div>
 															<div class="bento-feat-title">Personalized plans</div>
-															<div class="bento-feat-desc">Custom programs built around your specific scalp condition, lifestyle, and hair goals not off the shelf templates.</div>
+															<div class="bento-feat-desc">Custom programs built around
+																your specific scalp condition, lifestyle, and hair goals
+																not off the shelf templates.</div>
 														</div>
 
 														<div class="bento-card b-span-4">
-															<div class="bento-icon-box"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg></div>
+															<div class="bento-icon-box"><svg viewBox="0 0 24 24">
+																	<path d="M9 12l2 2 4-4" />
+																	<path
+																		d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" />
+																</svg></div>
 															<div class="bento-feat-title">Safe for all conditions</div>
-															<div class="bento-feat-desc">Carefully selected cosmetic grade treatments suitable for all hair types, skin tones, and conditions with no harsh side effects.</div>
+															<div class="bento-feat-desc">Carefully selected cosmetic
+																grade treatments suitable for all hair types, skin
+																tones, and conditions with no harsh side effects.</div>
 														</div>
 
 														<div class="bento-card b-span-4">
-															<div class="bento-icon-box"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+															<div class="bento-icon-box"><svg viewBox="0 0 24 24">
+																	<polyline
+																		points="22 12 18 12 15 21 9 3 6 12 2 12" />
+																</svg></div>
 															<div class="bento-feat-title">Visible progress</div>
-															<div class="bento-feat-desc">High resolution before and after imaging at every visit so you can see your progress clearly over time no guesswork.</div>
+															<div class="bento-feat-desc">High resolution before and
+																after imaging at every visit so you can see your
+																progress clearly over time no guesswork.</div>
 														</div>
 
 														<div class="bento-stat-wrapper">
 															<div class="bento-stat">
 																<div class="bento-stat-num"><span>2</span></div>
-																<div class="bento-stat-label">Midtown Manhattan &amp; White Plains Locations</div>
+																<div class="bento-stat-label">Midtown Manhattan &amp;
+																	White Plains Locations</div>
 															</div>
 															<div class="bento-stat">
 																<div class="bento-stat-num"><span>100%</span></div>
-																<div class="bento-stat-label">Non surgical, downtime free services</div>
+																<div class="bento-stat-label">Non surgical, downtime
+																	free services</div>
 															</div>
 														</div>
 
 														<div class="bento-card b-span-8 bento-testim">
 															<div class="bento-quote-mark">&#8221;</div>
-															<div class="bento-testim-quote">I had tried everything for almost two years oils, supplements, fancy shampoos. Nothing worked. After starting my sessions here I could actually see the difference in three months.</div>
+															<div class="bento-testim-quote">I had tried everything for
+																almost two years oils, supplements, fancy shampoos.
+																Nothing worked. After starting my sessions here I could
+																actually see the difference in three months.</div>
 															<div class="bento-author">
 																<div class="bento-author-av">JC</div>
 																<div>
 																	<div class="bento-author-name">James Carter</div>
-																	<div class="bento-author-role">Finance Professional, Manhattan</div>
+																	<div class="bento-author-role">Finance Professional,
+																		Manhattan</div>
 																</div>
 															</div>
 														</div>
 
-														<a href="https://hairregrowsolutions.com/contact-us/" class="bento-card b-span-4 bento-cta">
+														<a href="https://hairregrowsolutions.com/contact-us/"
+															class="bento-card b-span-4 bento-cta">
 															<div class="bento-cta-title">Ready to start?</div>
-															<div class="bento-feat-desc" style="color: rgba(0,0,0,0.7)">Book your free consultation today.</div>
+															<div class="bento-feat-desc" style="color: rgba(0,0,0,0.7)">
+																Book your free consultation today.</div>
 															<div class="bento-cta-btn">
 																Book Now
-																<svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+																<svg viewBox="0 0 24 24">
+																	<path d="M5 12h14M12 5l7 7-7 7" />
+																</svg>
 															</div>
 														</a>
 
@@ -7484,7 +7763,7 @@
 											</div>
 										</div>
 									</div>
-																		<div class="elementor-element elementor-element-9008c11 elementor-hidden-tablet elementor-hidden-mobile e-flex e-con-boxed e-con e-parent"
+									<div class="elementor-element elementor-element-9008c11 elementor-hidden-tablet elementor-hidden-mobile e-flex e-con-boxed e-con e-parent"
 										data-id="9008c11" data-element_type="container" data-e-type="container"
 										data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
 										<div class="e-con-inner">
@@ -9174,43 +9453,334 @@
 			document.addEventListener(event, lazyloadRunObserver);
 		});
 	</script>
-	<div id="hustle-popup-id-7"
-		class="hustle-ui hustle-popup hustle-palette--gray_slate hustle_module_id_7 module_id_7  " data-id="7"
-		data-render-id="0" data-tracking="enabled" role="dialog" aria-modal="true" data-intro="fadeIn"
-		data-outro="fadeOut" data-overlay-close="1" data-close-delay="false" style="opacity: 0;"
-		aria-label="Your Hair &amp; Scalp Wellness Journey ? popup">
-		<div class="hustle-popup-mask hustle-optin-mask" aria-hidden="true"></div>
-		<div class="hustle-popup-content">
-			<div class="hustle-info hustle-info--compact">
-				<div class="hustle-main-wrapper">
-					<div class="hustle-layout"><button class="hustle-button-icon hustle-button-close has-background">
-							<span class="hustle-icon-close" aria-hidden="true"></span>
-							<span class="hustle-screen-reader">Close this module</span>
-						</button>
-						<div class="hustle-content">
-							<div class="hustle-content-wrap">
-								<div class="hustle-group-title">
-									<h3 class="hustle-title">Your Hair &amp; Scalp Wellness Journey ?</h3>
-									<h4 class="hustle-subtitle">Start with a consultation and personalized plan.</h4>
-								</div>
-								<div class="hustle-group-content">
-									<p>Claim your $250 Voucher towards your session today</p>
-								</div>
-								<div class="hustle-cta-container"><a class="hustle-button hustle-button-cta "
-										href="tel:+1%209143338494" target="_self" data-cta-type="cta">+1 914 333
-										8494</a></div>
-							</div>
-						</div>
-						<div class="hustle-image hustle-image-fit--cover" aria-hidden="true"><img data-od-unknown-tag
-								data-od-xpath="/HTML/BODY/DIV[@id=&apos;page&apos;]/*[1][self::HEADER]/*[1][self::DIV]/*[2][self::DIV]/*[2][self::DIV]/*[2][self::DIV]/*[1][self::DIV]/*[1][self::DIV]/*[1][self::DIV]/*[2][self::DIV]/*[2][self::DIV]/*[1][self::DIV]/*[1][self::DIV]/*[3][self::FOOTER]/*[1][self::DIV]/*[1][self::DIV]/*[2][self::DIV]/*[2][self::DIV]/*[2][self::DIV]/*[8][self::DIV]/*[2][self::DIV]/*[1][self::DIV]/*[1][self::DIV]/*[1][self::DIV]/*[3][self::DIV]/*[1][self::IMG]"
-								src="https://hairregrowsolutions.com/wp-content/uploads/2026/04/shutterstock_2487906571-scaled.jpg"
-								alt="" class="hustle-image-position--centercenter" /></div>
-					</div>
+	<style>
+		.custom-premium-popup-overlay {
+			position: fixed;
+			top: 0;
+			left: 0;
+			width: 100vw;
+			height: 100vh;
+			background: rgba(0, 0, 0, 0.85);
+			backdrop-filter: blur(12px);
+			z-index: 999999;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			opacity: 0;
+			visibility: hidden;
+			transition: all 0.4s ease;
+		}
+
+		.custom-premium-popup-overlay.is-active,
+		.custom-premium-popup-overlay[style*="opacity: 1"] {
+			opacity: 1 !important;
+			visibility: visible !important;
+		}
+
+		.custom-premium-popup {
+			width: 90%;
+			max-width: 960px;
+			background: #0A0A0A;
+			border-radius: 24px;
+			display: flex;
+			overflow: hidden;
+			position: relative;
+			border: 1px solid rgba(217, 165, 32, 0.25);
+			box-shadow: 0 24px 60px rgba(0, 0, 0, 0.8), 0 0 40px rgba(217, 165, 32, 0.15);
+			transform: translateY(30px) scale(0.95);
+			transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+		}
+
+		.custom-premium-popup-overlay.is-active .custom-premium-popup,
+		.custom-premium-popup-overlay[style*="opacity: 1"] .custom-premium-popup {
+			transform: translateY(0) scale(1);
+		}
+
+		.custom-popup-image {
+			flex: 1;
+			background: url('https://hairregrowsolutions.com/wp-content/uploads/2026/04/shutterstock_2487906571-scaled.jpg') center/cover no-repeat;
+			position: relative;
+			min-height: 400px;
+		}
+
+		.custom-popup-image::after {
+			content: '';
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			background: linear-gradient(to right, rgba(0, 0, 0, 0) 0%, #0A0A0A 100%);
+		}
+
+		.custom-popup-content {
+			flex: 1;
+			padding: 60px 48px;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			position: relative;
+			background: #0A0A0A;
+		}
+
+		.custom-popup-close {
+			position: absolute;
+			top: 24px;
+			right: 24px;
+			background: rgba(255, 255, 255, 0.05);
+			border: 1px solid rgba(255, 255, 255, 0.1);
+			width: 40px;
+			height: 40px;
+			border-radius: 50%;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			color: #fff;
+			cursor: pointer;
+			transition: all 0.3s ease;
+			z-index: 10;
+		}
+
+		.custom-popup-close:hover {
+			background: rgba(217, 165, 32, 0.2);
+			color: #D9A520;
+			border-color: rgba(217, 165, 32, 0.5);
+			transform: rotate(90deg);
+		}
+
+		.custom-popup-eyebrow {
+			color: #D9A520;
+			font-family: 'Lexend Deca', sans-serif;
+			font-size: 12px;
+			font-weight: 600;
+			letter-spacing: 0.2em;
+			text-transform: uppercase;
+			margin-bottom: 16px;
+			display: inline-block;
+			background: rgba(217, 165, 32, 0.1);
+			padding: 6px 14px;
+			border-radius: 20px;
+			border: 1px solid rgba(217, 165, 32, 0.2);
+			width: fit-content;
+		}
+
+		.custom-popup-title {
+			font-family: 'Lexend Deca', sans-serif;
+			font-size: 38px;
+			font-weight: 700;
+			color: #fff;
+			line-height: 1.15;
+			margin-bottom: 16px;
+			letter-spacing: -0.02em;
+		}
+
+		.custom-popup-subtitle {
+			font-family: 'Lexend Deca', sans-serif;
+			font-size: 16px;
+			color: rgba(255, 255, 255, 0.6);
+			line-height: 1.6;
+			margin-bottom: 32px;
+		}
+
+		.custom-popup-voucher {
+			background: linear-gradient(135deg, rgba(217, 165, 32, 0.15) 0%, rgba(217, 165, 32, 0.03) 100%);
+			border: 1px dashed rgba(217, 165, 32, 0.4);
+			border-radius: 16px;
+			padding: 24px;
+			text-align: center;
+			margin-bottom: 32px;
+			position: relative;
+			overflow: hidden;
+		}
+
+		.custom-popup-voucher::before {
+			content: '';
+			position: absolute;
+			top: -50%;
+			left: -50%;
+			width: 200%;
+			height: 200%;
+			background: radial-gradient(circle, rgba(217, 165, 32, 0.1) 0%, transparent 60%);
+			animation: rotateGlow 10s linear infinite;
+			pointer-events: none;
+		}
+
+		@keyframes rotateGlow {
+			0% {
+				transform: rotate(0deg);
+			}
+
+			100% {
+				transform: rotate(360deg);
+			}
+		}
+
+		.custom-popup-voucher p {
+			color: #fff;
+			font-size: 15px;
+			font-weight: 500;
+			margin: 0;
+			position: relative;
+			z-index: 1;
+			font-family: 'Lexend Deca', sans-serif;
+		}
+
+		.custom-popup-voucher span {
+			display: block;
+			font-size: 36px;
+			font-weight: 700;
+			color: #D9A520;
+			margin-top: 8px;
+			position: relative;
+			z-index: 1;
+			line-height: 1;
+			font-family: 'Lexend Deca', sans-serif;
+		}
+
+		.custom-popup-btn {
+			background: #D9A520;
+			color: #000;
+			font-size: 16px;
+			font-weight: 600;
+			text-decoration: none;
+			font-family: 'Lexend Deca', sans-serif;
+			padding: 20px 32px;
+			border-radius: 40px;
+			text-align: center;
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			gap: 12px;
+			transition: all 0.3s ease;
+			box-shadow: 0 8px 24px rgba(217, 165, 32, 0.3);
+		}
+
+		.custom-popup-btn:hover {
+			background: #e8b82a;
+			transform: translateY(-3px);
+			box-shadow: 0 12px 32px rgba(217, 165, 32, 0.4);
+		}
+
+		.custom-popup-dismiss {
+			margin-top: 24px;
+			text-align: center;
+		}
+
+		.custom-popup-dismiss a {
+			color: rgba(255, 255, 255, 0.4);
+			font-size: 14px;
+			text-decoration: none;
+			transition: color 0.3s ease;
+			font-family: 'Lexend Deca', sans-serif;
+		}
+
+		.custom-popup-dismiss a:hover {
+			color: #fff;
+			text-decoration: underline;
+		}
+
+		@media (max-width: 900px) {
+			.custom-popup-content {
+				padding: 40px 32px;
+			}
+
+			.custom-popup-title {
+				font-size: 32px;
+			}
+		}
+
+		@media (max-width: 768px) {
+			.custom-premium-popup {
+				flex-direction: column;
+				max-width: 480px;
+			}
+
+			.custom-popup-image {
+				height: 240px;
+				min-height: auto;
+				flex: none;
+			}
+
+			.custom-popup-image::after {
+				background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, #0A0A0A 100%);
+			}
+
+			.custom-popup-content {
+				padding: 32px 24px;
+			}
+
+			.custom-popup-title {
+				font-size: 28px;
+			}
+
+			.custom-popup-voucher span {
+				font-size: 32px;
+			}
+		}
+	</style>
+
+	<div id="hustle-popup-id-7" class="custom-premium-popup-overlay" style="opacity: 0;">
+		<div class="custom-premium-popup">
+			<button class="custom-popup-close" aria-label="Close">
+				<svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"
+					stroke-linecap="round">
+					<path d="M1 1l12 12M13 1L1 13" />
+				</svg>
+			</button>
+			<div class="custom-popup-image"></div>
+			<div class="custom-popup-content">
+				<div class="custom-popup-eyebrow">Exclusive Offer</div>
+				<h3 class="custom-popup-title">Your Hair &amp; Scalp Wellness Journey</h3>
+				<p class="custom-popup-subtitle">Start with a professional consultation and receive a personalized
+					treatment plan.</p>
+
+				<div class="custom-popup-voucher">
+					<p>Claim your Voucher today</p>
+					<span>$250 OFF</span>
 				</div>
-				<p class="hustle-nsa-link"><a href="#">No thanks, I’m not interested!</a></p>
+
+				<a href="tel:+1%209143338494" class="custom-popup-btn">
+					<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+						stroke-linecap="round" stroke-linejoin="round">
+						<path
+							d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+					</svg>
+					Call +1 914 333 8494
+				</a>
+
+				<div class="custom-popup-dismiss">
+					<a href="#" class="custom-close-trigger">No thanks, I'm not interested</a>
+				</div>
 			</div>
 		</div>
 	</div>
+
+	<script>
+		document.addEventListener("DOMContentLoaded", () => {
+			const popupOverlay = document.getElementById('hustle-popup-id-7');
+			const closeBtns = document.querySelectorAll('.custom-popup-close, .custom-close-trigger');
+
+			// Auto-show the popup 1.5 seconds after page load
+			setTimeout(() => {
+				if (popupOverlay) {
+					popupOverlay.classList.add('is-active');
+					popupOverlay.style.opacity = '1';
+					popupOverlay.style.visibility = 'visible';
+				}
+			}, 1500);
+
+			closeBtns.forEach(btn => {
+				btn.addEventListener('click', (e) => {
+					e.preventDefault();
+					if (popupOverlay) {
+						popupOverlay.classList.remove('is-active');
+						popupOverlay.style.opacity = '0';
+						popupOverlay.style.visibility = 'hidden';
+					}
+				});
+			});
+		});
+	</script>
 	<script type="text/template" id="tmpl-elementor-templates-modal__header">
 	<div class="elementor-templates-modal__header__logo-area"></div>
 	<div class="elementor-templates-modal__header__menu-area"></div>
